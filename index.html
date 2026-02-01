@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Developer Portfolio | Engineering Authority</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=Fira+Code:wght@400;500&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #05070a; scroll-behavior: smooth; }
+        .mono { font-family: 'Fira Code', monospace; }
+        .glass { background: rgba(255, 255, 255, 0.02); backdrop-filter: blur(15px); border: 1px solid rgba(255, 255, 255, 0.05); }
+        .glow-hover:hover { box-shadow: 0 0 30px rgba(16, 185, 129, 0.2); border-color: rgba(16, 185, 129, 0.4); }
+        .gradient-text { background: linear-gradient(90deg, #10b981, #3b82f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .nav-blur { background: rgba(5, 7, 10, 0.8); backdrop-filter: blur(10px); }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+        .float-anim { animation: float 4s ease-in-out infinite; }
+    </style>
+</head>
+
+<body class="text-slate-300">
+
+    <nav class="fixed top-0 w-full z-50 nav-blur border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-white font-black tracking-tighter text-xl mono underline decoration-emerald-500">DEV<span class="text-emerald-500">.ARCHITECT</span></div>
+            <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+                <a href="#about" class="hover:text-emerald-400 transition">About</a>
+                <a href="#metrics" class="hover:text-emerald-400 transition">Stats</a>
+                <a href="#services" class="hover:text-emerald-400 transition">Expertise</a>
+            </div>
+            <a href="https://wa.me/2347087355065" class="bg-emerald-600 text-white px-6 py-2 rounded-full text-sm font-bold hover:bg-emerald-500 transition shadow-lg shadow-emerald-600/20">Direct Chat</a>
+        </div>
+    </nav>
+
+    <section id="about" class="relative pt-32 pb-16 px-6 max-w-7xl mx-auto">
+        <div class="absolute -top-24 -left-24 w-96 h-96 bg-emerald-500/10 blur-[150px] rounded-full"></div>
+
+        <div class="flex flex-col lg:flex-row gap-16 items-center">
+            <div class="w-full lg:w-1/2 grid grid-cols-12 gap-4">
+                <div class="col-span-12 group overflow-hidden rounded-2xl relative">
+                    <img src="https://i.ibb.co/9mtKkZM1/7146c7516509c6959f609f6391b6bdc3.jpg" 
+                         class="w-full h-80 object-cover grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700 shadow-2xl" alt="Lead Developer">
+                    <div class="absolute bottom-4 left-4 glass px-4 py-2 rounded-lg text-xs font-bold mono text-emerald-400">STATUS: ENCRYPTED_MODUS</div>
+                </div>
+                <div class="col-span-6 overflow-hidden rounded-2xl border border-white/5">
+                    <img src="https://i.ibb.co/Nd44gw7s/aa0f6dea70649d495a64cd7741a4f445-1.jpg" 
+                         class="w-full h-48 object-cover opacity-70 hover:opacity-100 hover:scale-110 transition-all duration-500" alt="Hardware">
+                </div>
+                <div class="col-span-6 overflow-hidden rounded-2xl border border-white/5">
+                    <img src="https://i.ibb.co/ZRvGGXyK/777c645d10459ed2c7496c2a6a903fbc.jpg" 
+                         class="w-full h-48 object-cover opacity-70 hover:opacity-100 hover:scale-110 transition-all duration-500" alt="Interface">
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/2 space-y-8">
+                <div class="space-y-4">
+                    <h4 class="mono text-emerald-400 text-sm tracking-widest uppercase">// 10+ YEARS OF BENCHMARK EXCELLENCE</h4>
+                    <h2 class="text-5xl md:text-6xl font-black text-white leading-tight">
+                        Experience the Peak of <span class="gradient-text">Digital Mastery.</span>
+                    </h2>
+                </div>
+
+                <div class="space-y-6 text-lg leading-relaxed text-slate-400">
+                    <p>
+                        In an era of generic templates, we specialize in <span class="text-white font-bold">high-stakes engineering.</span> We architect powerful digital ecosystems designed to dominate.
+                    </p>
+                    <p class="border-l-4 border-emerald-500 pl-6 italic bg-white/5 py-6 rounded-r-xl text-white">
+                        "Your brand deserves more than a website. It deserves a high-performance engine that operates with bank-grade security and absolute precision."
+                    </p>
+                </div>
+
+                <div class="pt-4">
+                    <a href="https://wa.me/2347087355065" 
+                       class="group relative inline-flex items-center gap-4 bg-emerald-600 hover:bg-emerald-500 text-white px-10 py-5 rounded-full font-bold text-lg transition-all shadow-xl shadow-emerald-900/40">
+                        <i class="fab fa-whatsapp text-2xl group-hover:rotate-12 transition-transform"></i>
+                        Initiate Private Consultation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metrics" class="py-12 px-6 max-w-7xl mx-auto">
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="glass p-8 rounded-3xl text-center glow-hover transition-all">
+                <h3 class="text-4xl font-black text-white mb-2">250+</h3>
+                <p class="text-xs mono uppercase text-emerald-500 tracking-tighter">Projects Delivered</p>
+            </div>
+            <div class="glass p-8 rounded-3xl text-center glow-hover transition-all">
+                <h3 class="text-4xl font-black text-white mb-2">99.9%</h3>
+                <p class="text-xs mono uppercase text-emerald-500 tracking-tighter">Security Uptime</p>
+            </div>
+            <div class="glass p-8 rounded-3xl text-center glow-hover transition-all">
+                <h3 class="text-4xl font-black text-white mb-2">12+</h3>
+                <p class="text-xs mono uppercase text-emerald-500 tracking-tighter">Global Awards</p>
+            </div>
+            <div class="glass p-8 rounded-3xl text-center glow-hover transition-all">
+                <h3 class="text-4xl font-black text-white mb-2">100%</h3>
+                <p class="text-xs mono uppercase text-emerald-500 tracking-tighter">Client Retention</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h4 class="mono text-emerald-400 text-sm tracking-widest uppercase mb-4">// CORE_COMPETENCIES</h4>
+            <h2 class="text-4xl font-black text-white">The Gold Standard</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass p-8 rounded-3xl glow-hover transition-all group">
+                <i class="fas fa-shield-check text-emerald-500 text-3xl mb-6 block"></i>
+                <h3 class="text-xl font-bold text-white mb-4 font-mono uppercase text-sm">Fortified Security</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Encrypted data flows and bank-grade protection for every user interaction.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl glow-hover transition-all border-emerald-500/20 group">
+                <i class="fas fa-chart-line text-blue-400 text-3xl mb-6 block"></i>
+                <h3 class="text-xl font-bold text-white mb-4 font-mono uppercase text-sm">Scalability Expert</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Built to grow. We ensure your infrastructure handles massive traffic without a sweat.</p>
+            </div>
+            <div class="glass p-8 rounded-3xl glow-hover transition-all group">
+                <i class="fas fa-trophy text-purple-400 text-3xl mb-6 block"></i>
+                <h3 class="text-xl font-bold text-white mb-4 font-mono uppercase text-sm">Precision UI</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Pixel-perfect designs that align with your business goals and user psychology.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 text-center border-t border-white/5 relative overflow-hidden">
+        <div class="absolute bottom-0 left-1/2 -translate-x-1/2 w-full h-1 bg-gradient-to-r from-transparent via-emerald-500 to-transparent opacity-20"></div>
+        <p class="text-slate-500 text-sm mono tracking-widest uppercase mb-4">&copy; 2026 Developer Architect. Finalized System Build.</p>
+        <div class="flex justify-center gap-6 text-slate-400">
+            <i class="fab fa-github hover:text-white cursor-pointer transition"></i>
+            <i class="fab fa-linkedin hover:text-white cursor-pointer transition"></i>
+            <i class="fab fa-twitter hover:text-white cursor-pointer transition"></i>
+        </div>
+    </footer>
+
+</body>
+</html>
